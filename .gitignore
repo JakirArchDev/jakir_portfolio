@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Working folders (see README). From materials/ only the raw demo videos are committed;
+# covers and notes stay local. Deliverables such as the portfolio PDF are rebuilt with
+# `npm run pdf`.
+materials/**
+!materials/**/
+!materials/**/*.mp4
+!materials/**/*.webm
+# Withheld: this recording shows third-party personal details.
+materials/case-studies/4.17-tekla-drawing-dimension-validation/
+# Kept local because of their size; the demo_compressed.mp4 beside each is committed.
+materials/case-studies/4.35-precast-duct-bank-configurator/demo.mp4
+materials/case-studies/4.43-trade-preconstruction-estimating/demo.mp4
+# Local backup of the web videos as they were before compression.
+materials/web-videos-original/
+deliverables/
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+
+# Vite / tooling
+*.local
+.cache/
+.turbo/
+coverage/
+
+# TypeScript
+*.tsbuildinfo

@@ -1,0 +1,16 @@
+:root {
+  --font-sans: 'Segoe UI', 'Artifakt Element', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-mono: 'Consolas', 'Cascadia Mono', 'Courier New', monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-mono,
+code,
+pre {
+  font-family: var(--font-mono);
+}

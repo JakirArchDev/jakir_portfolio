@@ -1,0 +1,1133 @@
+================================================================================
+PORTFOLIO — MD JAKIR ALI
+BIM/CAD Engineer | Revit API & AEC Data Integration
+================================================================================
+
+Document version: May 2026
+Source: Portfolio website (React / Vite)
+Total project case studies: 16
+
+================================================================================
+TABLE OF CONTENTS
+================================================================================
+
+  1. Professional Profile
+  2. Core Capabilities
+  3. Portfolio Summary (All Projects at a Glance)
+  4. Detailed Project Case Studies (1–16)
+  5. Technology Stack Overview
+  6. Media Assets Reference (Images & Videos)
+  7. Skills & Keywords Index
+
+================================================================================
+1. PROFESSIONAL PROFILE
+================================================================================
+
+Name:           Md Jakir Ali
+Title:          BIM/CAD Engineer | Revit API & AEC Data Integration
+
+Summary:
+  BIM/CAD Engineer and Revit Plugin Developer with 5+ years of experience
+  delivering custom automation solutions for architecture, engineering, and
+  construction teams. Focus on turning BIM, CAD, and GIS data into reliable,
+  connected workflows that reduce manual work, improve accuracy, and scale
+  across projects.
+
+  Background combines hands-on BIM/CAD modeling with software development,
+  allowing automation design that aligns with real project constraints, BIM
+  standards, and delivery requirements. Built automation systems used across
+  multi-project BIM environments and integrated Revit data into cloud-based
+  platforms and GIS workflows.
+
+  Tools extract, validate, and synchronize data from Revit models into
+  spreadsheets, databases, GIS platforms, and cloud systems.
+
+================================================================================
+2. CORE CAPABILITIES
+================================================================================
+
+  • Revit Plugin Development
+    Custom Revit plugin development (C#, Python)
+
+  • Dynamo & Python Scripting
+    Dynamo and Python scripting for BIM automation and batch processing
+
+  • Revit Modeling
+    Architectural and structural Revit modeling aligned with BEPs and LODs
+
+  • Parametric Families
+    Parametric Revit family creation and standards enforcement
+
+  • AutoCAD Automation
+    AutoCAD automation using .NET and AutoLISP
+
+  • BIM–GIS Integration
+    BIM–GIS integration, including ArcGIS automation and spatial data workflows
+
+  • Data Extraction
+    Automated data extraction to Excel, databases, and internal systems
+
+  • APS & Cloud Integration
+    Autodesk Platform Services (APS / Forge) and ACC / BIM 360 integration
+
+================================================================================
+3. PORTFOLIO SUMMARY (ALL PROJECTS AT A GLANCE)
+================================================================================
+
+ #  | ID                              | Short Title
+----|---------------------------------|------------------------------------------
+  1 | autocad-engineering-automation  | AutoCAD MEP Automation Plugin
+  2 | cad-measurement-cloud           | CAD Measurement & Cloud Platform
+  3 | parametric-modular-cad          | Parametric Modular CAD Platform
+  4 | revit-tagging-automation        | Revit Multi-View Tagging Add-In
+  5 | revit-clash-coordination        | Revit Clash Detection Add-In
+  6 | revit-mep-penetration           | Revit MEP Penetration Add-In
+  7 | ai-revit-automation-platform    | AI-Assisted Revit Automation Platform
+  8 | geospatial-bim-integration      | Geospatial-to-BIM Integration Workflow
+  9 | ai-revit-wall-panelization      | AI Revit Wall Panelization
+ 10 | revit-panel-joint-controller    | Wall Panel & Joint Controller
+ 11 | ifc-damage-export               | IFC Damage Export Module
+ 12 | sketchup-fitted-furniture-configurator | SketchUp Fitted Furniture Configurator
+ 13 | qa-validation                   | BIM Model Validation Framework
+ 14 | bim-gis                         | Revit-to-GIS Sync Pipeline
+ 15 | aps-cloud                       | ACC Model Data Hub
+ 16 | model-coordination              | Multi-Discipline Coordination
+
+Website detail URLs: /projects/<id>  (e.g. /projects/revit-tagging-automation)
+
+================================================================================
+4. DETAILED PROJECT CASE STUDIES
+================================================================================
+
+--------------------------------------------------------------------------------
+PROJECT 1 OF 16
+--------------------------------------------------------------------------------
+
+ID:             autocad-engineering-automation
+Category:       AutoCAD Engineering Automation
+Title:          AutoCAD Engineering Automation Plugin – Automated MEP Configuration,
+                Elevation Generation & Intelligent Dimensioning System
+Short Title:    AutoCAD MEP Automation Plugin
+
+PROBLEM:
+  Engineering teams were manually assigning layers and standards, configuring
+  MEP drafting properties, generating elevation views from 2D floor plans, and
+  repeatedly placing dimensions during revisions. This consumed significant
+  production time and introduced frequent drawing inconsistencies.
+
+APPROACH:
+  Built a rule-driven AutoCAD .NET plugin in C# with three core engines: an
+  intelligent configuration engine for standards enforcement, an automated
+  elevation generation engine from floor-plan geometry, and an intelligent
+  dimensioning module that recalculates and updates aligned dimensions after
+  geometry changes.
+
+TECHNOLOGY:
+  AutoCAD .NET API (C#), geometry analysis, metadata extraction, rule-based
+  drafting logic, automated annotation algorithms, layer management engine,
+  parametric dimension generation, Windows plugin UI
+
+OUTCOME:
+  Reduced drafting time by 60–75%, standardized engineering output across
+  projects, reduced revision-related dimension errors, and improved production
+  scalability for architecture and MEP teams.
+
+KEY METRICS:
+  • 60–75% — Drafting time reduction
+  • 3 — Core automation engines
+  • 100% — Standards-driven output
+
+SYSTEM ARCHITECTURE:
+  Floor Plan → Geometry Parser → Rule Engine → Elevation Generator →
+  Dimension Module → Output Drawing
+  (Rule-based drafting pipeline from floor plan to final engineering output)
+
+DESIGN CONSIDERATIONS:
+  • Centralized rule definitions for layer, color, style, and annotation compliance
+  • Geometry parser tuned for walls, openings, and extents used by both elevation and dimensions
+  • Dimension baseline and spacing strategy to preserve readability in dense layouts
+  • Revision-safe update flow so dimensioning remains reliable after plan changes
+  • Modular architecture allowing project-specific plugin extensions
+  • Applications: Architecture, MEP engineering, construction documentation, industrial drafting, facility design
+
+CODE SAMPLE (C#):
+  var entities = GeometryScanner.Collect(planModelSpace);
+  var config = ProjectRuleSet.Load(projectProfile);
+  DraftConfigurator.Apply(entities, config.LayerRules);
+  var elevations = ElevationEngine.Generate(entities, config.ElevationRules);
+  DimensionEngine.PlaceAligned(elevations, config.DimensionRules);
+  DrawingWriter.Commit(elevations);
+
+MEDIA:
+  Images: 01-Engineering Automation-01.png, 01-Engineering Automation-02.png
+  Video:  autocad-engineering-automation.mp4
+  Narration: Automated engineering workflow — drafting, elevation creation, dimension generation.
+
+--------------------------------------------------------------------------------
+PROJECT 2 OF 16
+--------------------------------------------------------------------------------
+
+ID:             cad-measurement-cloud
+Category:       Construction Tech & CAD Automation
+Title:          Cloud-Based CAD Measurement & Elevation Automation Platform –
+                Wall System Quantification & AI-Integrated Documentation
+Short Title:    CAD Measurement & Cloud Platform
+
+PROBLEM:
+  Construction and facade engineering teams manually identified wall and
+  storefront assemblies from floor plans, measured elevations by hand,
+  transferred dimensions into spreadsheets or PDFs, validated via repeated
+  manual review, and coordinated fabrication data across disconnected systems.
+  Time-consuming, error-prone, difficult to scale, hard to standardize.
+
+APPROACH:
+  Contributed to design and automation architecture of a hybrid CAD + cloud
+  platform converting architectural floor plans into structured wall/elevation
+  documentation. Pipeline: CAD geometry parsing and wall detection (ST-100,
+  ST-300, ST-410), rule-based elevation and measurement extraction with
+  grid/laser alignment, cloud project synchronization with validation and
+  approval workflows, intelligent PDF export with AI-assisted summarization
+  and Q&A for faster QA/QC.
+
+TECHNOLOGY:
+  AutoCAD API / Autodesk integration, rule-based spatial analysis, measurement
+  automation logic, cloud database synchronization, PDF generation engine,
+  AI-assisted document processing, web-based review and validation interface
+
+OUTCOME:
+  Reduced manual elevation measurement time by 60–80%, minimized dimension
+  transfer errors, accelerated façade and shop drawing preparation, standardized
+  wall system documentation, enabled centralized approval workflows, improved
+  fabrication readiness.
+
+KEY METRICS:
+  • 60–80% — Measurement time saved
+  • 4 — Platform subsystems
+  • 100% — Cloud-synced records
+
+SYSTEM ARCHITECTURE:
+  Floor Plan → Geometry Parser → Wall Classification → Measurement Engine →
+  Cloud Database → PDF Generator → AI Review
+
+DESIGN CONSIDERATIONS:
+  • CAD wall detection: parse geometry boundaries, map assemblies to structured records
+  • Automated elevation extraction: widths, heights, panel segmentation per wall module
+  • Cloud sync: dashboards, element-level records, remote review, validation, version history
+  • PDF + AI layer: structured exports with summarization, measurement Q&A
+  • Modular architecture for curtain wall, storefront, prefab, BIM takeoff, modular manufacturing
+
+CODE SAMPLE (C#):
+  var walls = WallDetector.FindBySystemId(modelSpace, new[] { "ST-100", "ST-300", "ST-410" });
+  var measurements = MeasurementEngine.ExtractElevations(walls, project.GridRules);
+  await CloudSync.PushRecordsAsync(projectId, measurements);
+  var pdf = PdfExporter.BuildElevationPackage(measurements);
+
+MEDIA:
+  Images: 02-CAD Viewer-01.png, 02-CAD Viewer-02.png, 02-CAD Viewer-03.png
+  Video:  cad-measurement-platform.mp4
+
+--------------------------------------------------------------------------------
+PROJECT 3 OF 16
+--------------------------------------------------------------------------------
+
+ID:             parametric-modular-cad
+Category:       Parametric Engineering & CAD Automation
+Title:          Parametric 3D Modular Configuration Platform with AutoCAD Integration
+                & AI-Assisted Engineering Automation
+Short Title:    Parametric Modular CAD Platform
+
+PROBLEM:
+  Manufacturers and interior construction teams manually drafted cabinet and
+  wall assemblies, redrew similar modules repeatedly, updated dimensions by hand,
+  prepared shop drawings separately, and coordinated installation without a
+  unified system — time-intensive, error-prone, difficult to standardize and scale.
+
+APPROACH:
+  Contributed to architecture and automation design of a constraint-driven
+  parametric platform for modular cabinetry and interior systems: real-time
+  parametric assembly engine, metadata-driven component libraries, property-based
+  regeneration, AI-assisted configuration and BOM support, installation sequencing,
+  and AutoCAD .NET export of production-ready shop drawings.
+
+TECHNOLOGY:
+  Parametric geometry engine, modular component inheritance, real-time 3D rendering,
+  metadata-driven asset management (JSON/database), AutoCAD .NET integration,
+  DWG/DXF export automation, AI-assisted interface layer, structured project database
+
+OUTCOME:
+  Reduced manual drafting time by 60–80%, eliminated repetitive redrawing,
+  standardized component libraries, improved manufacturing accuracy, accelerated
+  shop drawing generation, streamlined installation preparation.
+
+KEY METRICS:
+  • 60–80% — Drafting time saved
+  • 6 — Platform subsystems
+  • 100% — Constraint-driven output
+
+SYSTEM ARCHITECTURE:
+  User Input → Parametric Engine → Constraint Solver → Metadata Layer →
+  CAD Export → Installation
+
+DESIGN CONSIDERATIONS:
+  • Parametric assembly engine: templates, constraints, parent-child relationships
+  • Metadata-driven library: cabinet templates, panels, hardware — JSON/database
+  • Property editor: width, height, depth, quantity, offsets, materials
+  • AI workflow: natural-language edits, rule validation, layout assistance, BOM prep
+  • Installation sequencing and fabrication-ready documentation
+  • AutoCAD export: 2D layouts, tagged annotations, layer-structured DWG
+  • Applications: modular cabinetry, interior systems, prefab, furniture engineering, CPQ
+
+CODE SAMPLE (C#):
+  var assembly = ParametricEngine.BuildFromTemplate(templateId, new { Width = 2400, Height = 720, Depth = 580 });
+  ConstraintSolver.Resolve(assembly);
+  var bom = BomGenerator.FromAssembly(assembly);
+  CadExporter.WriteShopDrawing(dwg, assembly, project.LayerRules);
+
+MEDIA:
+  Images: 03-3D CAD Automation-01.png through 03-3D CAD Automation-08.png (8 slides, carousel)
+  Video:  parametric-modular-platform.mp4
+
+--------------------------------------------------------------------------------
+PROJECT 4 OF 16
+--------------------------------------------------------------------------------
+
+ID:             revit-tagging-automation
+Category:       Revit API & BIM Documentation
+Title:          Revit API Documentation Automation Add-In – Intelligent Multi-View
+                Tagging & Overlap-Aware Annotation Engine
+Short Title:    Revit Multi-View Tagging Add-In
+
+PROBLEM:
+  Documentation teams manually place wall, door, window, room, and family instance
+  tags across dozens or hundreds of floor plan views and thousands of elements —
+  consuming production time, producing overlapping unreadable tags, inconsistent
+  layouts, and repeated QA cycles. Minor plan changes force re-tagging.
+
+APPROACH:
+  Designed and developed a Revit API add-in (C#/.NET) with configurable rule-based
+  tagging engine and batch view processor. Places tags by category with filters
+  and thresholds, processes multiple ViewPlans in grouped transactions, applies
+  bounding-box intersection checks with offset recalculation and leader
+  repositioning to reduce overlap, leader crossing, and text stacking.
+
+TECHNOLOGY:
+  Revit API (C#), .NET Framework, WPF UI, FilteredElementCollector, IndependentTag API,
+  BoundingBoxXYZ spatial analysis, transaction management, ViewPlan traversal
+
+OUTCOME:
+  Reduced manual tagging time by 70–90%, improved sheet readability via overlap
+  management, standardized documentation across views, reduced QA cleanup effort,
+  increased scalability for large residential and multifamily projects.
+
+KEY METRICS:
+  • 70–90% — Tagging time saved
+  • 5 — Tag categories
+  • 100+ — Views per batch
+
+SYSTEM ARCHITECTURE:
+  Views → Element Collector → Rule Evaluator → Collision Detector →
+  Tag Placement → Logging
+
+DESIGN CONSIDERATIONS:
+  • Intelligent placement for walls, doors, windows, rooms, family instances
+  • Multi-view batch processing with transaction grouping and rollback safety
+  • Overlap avoidance: BoundingBoxXYZ checks, offset recalculation, leader repositioning
+  • WPF rule UI: minimum wall length, orientation, leader visibility, offsets, priority
+  • Modular separation: UI, rule evaluation, spatial collision logic, batch execution
+  • Ideal for architecture firms, BIM production teams, multifamily documentation
+
+CODE SAMPLE (C#):
+  using (var tx = new Transaction(doc, "Batch Tag Views")) {
+    tx.Start();
+    foreach (var view in selectedViews) {
+      var elements = new FilteredElementCollector(doc, view.Id)
+        .WherePasses(categoryFilter).ToElements();
+      foreach (var el in elements) {
+        if (!TagRules.ShouldTag(el, rules)) continue;
+        var tag = TagFactory.Create(doc, view, el, rules);
+        TagPlacementResolver.AvoidOverlap(tag, view, placedTags);
+      }
+    }
+    tx.Commit();
+  }
+
+MEDIA:
+  Images: revit-tagging-01.jpg through revit-tagging-07.jpg (7 slides, carousel)
+  Video:  revit-tagging-automation.mp4
+
+--------------------------------------------------------------------------------
+PROJECT 5 OF 16
+--------------------------------------------------------------------------------
+
+ID:             revit-clash-coordination
+Category:       BIM Coordination & VDC
+Title:          Revit BIM Coordination Automation Add-In – Intelligent Clash Detection
+                & Structured Review Workflow System
+Short Title:    Revit Clash Detection Add-In
+
+PROBLEM:
+  Coordination teams manually navigate 3D models floor-by-floor for pipe-vs-beam,
+  duct-vs-structure, and equipment clearance conflicts — or rely on external
+  Navisworks exports with repeated back-and-forth. Hundreds or thousands of clashes
+  across multi-floor high-rise, hospital, or industrial buildings are difficult
+  to scale under tight deadlines.
+
+APPROACH:
+  Developed a Revit API add-in (C#/.NET) automating geometry-based clash detection
+  with structured WPF review interface inside Revit. Scans discipline categories using
+  bounding boxes and solid intersection checks, stores clashes in structured dataset,
+  enables filtered review with status tracking, batch multi-floor processing, and
+  automated 3D navigation with isolation, highlighting, and zoom-to-clash.
+
+TECHNOLOGY:
+  Revit API (C#), .NET Framework, WPF, FilteredElementCollector, GeometryElement &
+  Solid intersection, BoundingBoxXYZ filtering, transaction/sub-transaction handling,
+  view-specific element isolation
+
+OUTCOME:
+  Reduced manual coordination time by 50–70%, accelerated clash review cycles,
+  improved multi-discipline clarity, reduced downstream RFIs and field conflicts,
+  enabled scalable clash management for large coordinated models.
+
+KEY METRICS:
+  • 50–70% — Coordination time saved
+  • 4 — Workflow modules
+  • 1000+ — Clashes per model
+
+SYSTEM ARCHITECTURE:
+  Model → Category Filter → Intersection → Clash Dataset → Review UI → 3D Navigation
+
+DESIGN CONSIDERATIONS:
+  • Clash engine: solid intersection, bounding-box pre-filter, category pairs, tolerances
+  • Review UI: sortable tables, search, discipline grouping, Open/Reviewed/Resolved status
+  • Navigation: zoom-to-element, temporary isolation, section box focus, color highlighting
+  • Batch coordination: multi-floor runs, issue grouping by discipline
+  • Ideal for high-rise, healthcare, industrial, infrastructure, enterprise VDC teams
+
+CODE SAMPLE (C#):
+  var pairs = ClashRuleSet.GetEnabledPairs(rules);
+  var clashes = ClashEngine.Detect(doc, pairs, toleranceMm);
+  ClashRepository.Save(sessionId, clashes);
+  NavigationController.ZoomToClash(doc, uidoc, clashes[0]);
+  HighlightController.IsolateConflicts(doc, view, clashes[0]);
+
+MEDIA:
+  Images: revit-clash-01.jpg through revit-clash-09.jpg (9 slides, carousel)
+  Video:  revit-clash-coordination.mp4
+
+--------------------------------------------------------------------------------
+PROJECT 6 OF 16
+--------------------------------------------------------------------------------
+
+ID:             revit-mep-penetration
+Category:       BIM Coordination & Constructability
+Title:          Revit BIM Automation Add-In – Automated MEP Penetration & Opening
+                Generation from Clash Detection
+Short Title:    Revit MEP Penetration Add-In
+
+PROBLEM:
+  MEP systems intersect beams, slabs, walls, and ceilings. Engineers manually detect
+  clashes, create opening families, align penetrations to pipe routing, adjust clearances,
+  and repeat on revisions — hundreds or thousands of times on large projects.
+  Production delays, inconsistent opening sizes, missed penetrations, field rework, RFIs.
+
+APPROACH:
+  Designed and implemented a Revit API add-in (C#/.NET) interpreting pipe-to-host clashes
+  via solid intersection and bounding-box pre-filtering, generating parametric wall, slab,
+  beam, and ceiling openings with configurable clearance rules. WPF coordination dashboard
+  supports clash review, batch opening placement, processed-clash tracking, updates after
+  model changes.
+
+TECHNOLOGY:
+  Revit API (C#), .NET Framework, solid intersection geometry, FilteredElementCollector,
+  FamilyInstance placement automation, transaction management, WPF UI, view-specific clash navigation
+
+OUTCOME:
+  Reduced manual penetration modeling time by 70–90%, standardized opening dimensions,
+  eliminated missed pipe penetrations, reduced coordination RFIs, scalable automation
+  for healthcare, industrial, and high-rise projects.
+
+KEY METRICS:
+  • 70–90% — Penetration time saved
+  • 4 — Opening host types
+  • 1000+ — Openings per project
+
+SYSTEM ARCHITECTURE:
+  Clash Data → Geometry Engine → Rule Evaluator → Host Detection →
+  Opening Placement → Dashboard
+
+DESIGN CONSIDERATIONS:
+  • Clash engine: pipe vs wall, slab, ceiling, beam pairs
+  • Opening generation: host type, diameter/routing vector, thickness, clearance, aligned families
+  • Rule configuration: family selection, tolerances, host filters, linked models, naming
+  • Coordination UI: clash list, navigate-to-clash, individual/batch generation, processed-state
+  • Ideal for hospitals, towers, industrial plants, airports, data centers, design-build VDC
+
+CODE SAMPLE (C#):
+  var clash = ClashIndex.Get(clashId);
+  var host = HostResolver.FindPipeHost(doc, clash, rules);
+  var spec = OpeningSpec.FromPipe(clash.MepElement, rules.ClearanceMm);
+  using (var tx = new Transaction(doc, "Place Penetration")) {
+    tx.Start();
+    OpeningPlacer.PlaceAligned(doc, host, spec, rules.FamilyMap);
+    tx.Commit();
+  }
+
+MEDIA:
+  Images: revit-penetration-01.jpg through revit-penetration-09.jpg (9 slides, carousel)
+  Video:  revit-mep-penetration.mp4
+
+--------------------------------------------------------------------------------
+PROJECT 7 OF 16
+--------------------------------------------------------------------------------
+
+ID:             ai-revit-automation-platform
+Category:       AI + BIM Automation
+Title:          AI-Assisted Revit Automation Platform – Natural Language–Driven Parametric
+                Structural Generation System
+Short Title:    AI-Assisted Revit Automation Platform
+
+PROBLEM:
+  Industrial and modular BIM teams repeatedly generate framing systems, configure
+  parametric families, populate members, and adjust spacing/material parameters while
+  preserving standards. Manual placement, repetitive copying, Dynamo graphs, or custom
+  scripts slow design iteration, prefab readiness, and structural coordination.
+
+APPROACH:
+  Architected a hybrid Revit API add-in with AI backend translating natural-language
+  modeling requests into structured API operations. In-Revit AI command panel, rule-governed
+  parametric generation engine, controlled regeneration workflows — conversational
+  structural assembly generation without losing engineering constraints.
+
+TECHNOLOGY:
+  Autodesk Revit API (C#/.NET), WPF panel, cloud AI/LLM integration, parametric family control,
+  constraint-driven placement algorithms, transaction/regeneration management, geometry boundary detection
+
+OUTCOME:
+  Reduced repetitive structural modeling time by 60–85%, enabled natural-language modeling
+  for non-programmers, improved layout consistency, accelerated modular system iteration,
+  scaled prefabricated structural design workflows.
+
+KEY METRICS:
+  • 60–85% — Modeling time saved
+  • 4 — Core platform layers
+  • 100% — Rule-governed generation
+
+SYSTEM ARCHITECTURE:
+  User Prompt → AI Interpreter → Rule Engine → Parametric Generator →
+  Revit API → Regeneration
+
+DESIGN CONSIDERATIONS:
+  • AI command interpretation maps intent to safe, structured modeling operations
+  • Parametric generation enforces spacing, host constraints, family standards
+  • Rule layer: member thresholds, clearances, support placement, type/material enforcement
+  • Regeneration updates connected members after parameter or boundary changes
+  • Ideal for modular construction, steel framing, prefab systems, AI-driven AEC automation
+
+CODE SAMPLE (C#):
+  var intent = AiCommandInterpreter.Parse(userPrompt);
+  var command = RuleEngine.MapIntent(intent, projectRules);
+  using (var tx = new Transaction(doc, "Generate Structural Assembly")) {
+    tx.Start();
+    ParametricGenerator.Execute(doc, command);
+    doc.Regenerate();
+    tx.Commit();
+  }
+
+MEDIA:
+  Images: 07-Revit-MCP-1.png, 07-Revit-MCP-2.png, 07-Revit-MCP-3.png (carousel)
+  Video:  ai-revit-automation-platform.mp4
+
+--------------------------------------------------------------------------------
+PROJECT 8 OF 16
+--------------------------------------------------------------------------------
+
+ID:             geospatial-bim-integration
+Category:       GIS–BIM Coordination
+Title:          Geospatial-to-BIM Integration Workflow – GIS-Referenced Site Alignment
+                & Shared Coordinate Automation in Revit
+Short Title:    Geospatial-to-BIM Integration Workflow
+
+PROBLEM:
+  Large BIM programs suffer from base-point errors, rotated links, survey mismatches,
+  and GIS/BIM drift between civil and building teams. Without reliable georeferencing,
+  linked models misalign, survey imports shift, clash detection becomes unreliable,
+  and GPS-based field layout is compromised.
+
+APPROACH:
+  Designed a repeatable workflow tying map/GIS site reference to Revit shared coordinates.
+  Establishes verified site location, configures survey/project base points and true north,
+  integrates CAD survey and consultant references, validates grid/model orientation propagation
+  across linked files for consistent discipline alignment.
+
+TECHNOLOGY:
+  Autodesk Revit, Shared Coordinates, Survey Point & Project Base Point management,
+  GIS/map referencing, CAD survey import workflows, multi-model linking alignment,
+  True North vs Project North configuration
+
+OUTCOME:
+  Eliminated cross-discipline coordinate drift, reduced model shifting during linking,
+  improved GIS–BIM integration reliability, enabled GPS-based construction layout checks,
+  increased clash detection consistency for site-scale coordination.
+
+KEY METRICS:
+  • 100% — Shared-coordinate alignment
+  • 0 — Manual re-link shifts (target)
+  • Multi — Disciplines aligned
+
+SYSTEM ARCHITECTURE:
+  Map/GIS → Coord. Selection → Shared Setup → Survey Import →
+  Model Alignment → Multi-Discipline
+
+DESIGN CONSIDERATIONS:
+  • Verify project footprint and regional coordinate zone before model setup
+  • Configure geographic location, survey point, base point, true north consistently
+  • Mapped survey/CAD references to prevent translation and rotation drift
+  • Validate grid orientation and shared-coordinate propagation to consultant models
+  • Federated reference frame for architecture, structure, MEP, and civil models
+  • Reusable project-start standard for infrastructure and campus programs
+
+WORKFLOW:
+  Map/GIS → Coordinate Selection → Shared Coordinate Setup
+  Survey/CAD Import → Grid Validation → Linked Model Publish
+  Federated Check → Clash/Field Layout Verification
+
+MEDIA:
+  Images: 08-GeoJson-1.png, 08-GeoJson-2.png
+  Video:  geospatial-bim-integration.mp4
+
+--------------------------------------------------------------------------------
+PROJECT 9 OF 16
+--------------------------------------------------------------------------------
+
+ID:             ai-revit-wall-panelization
+Category:       BIM-to-Fabrication Automation
+Title:          AI-Assisted Revit Wall Panelization System – Automated Façade Segmentation
+                & Prefabrication Parameter Engine
+Short Title:    AI Revit Wall Panelization
+
+PROBLEM:
+  Prefab and modular workflows require wall systems segmented into fabrication-friendly
+  panels, aligned around doors/windows, constrained to standard dimensions, with consistent
+  fabrication metadata. Manual segmentation across large projects is slow, error-prone,
+  and difficult to standardize — especially with variable lengths, openings, corners, edges.
+
+APPROACH:
+  Developed a Revit API add-in (C#/.NET) with boundary-aware wall segmentation and
+  opening-aware logic, rule-driven and AI-assisted bulk metadata assignment. Configuration
+  UI for panel templates, dimensional rules, naming conventions, thresholds; batch processing
+  with transaction grouping generates standardized, production-ready panelized assemblies.
+
+TECHNOLOGY:
+  Autodesk Revit API (C#/.NET), WPF UI, wall splitting & family replacement, geometry boundary
+  extraction, door/window detection, parametric family manipulation, rule-based configuration
+  engine, AI-assisted metadata assignment, transaction/regeneration management
+
+OUTCOME:
+  Reduced manual wall segmentation time by 70–85%, standardized façade panel dimensions,
+  eliminated inconsistent parameter assignments, improved prefabrication readiness,
+  reduced QA/QC time related to panel inconsistencies.
+
+KEY METRICS:
+  • 70–85% — Segmentation time saved
+  • Opening-aware — Panel logic
+  • Batch — Multi-wall processing
+
+SYSTEM ARCHITECTURE:
+  Wall Selection → Geometry Analyzer → Segmentation Engine → Opening Handler →
+  AI Param Engine → Panel Placement
+
+DESIGN CONSIDERATIONS:
+  • Boundary-aware segmentation normalizes lengths to fabrication constraints
+  • Opening-aware logic adapts splits around doors/windows
+  • Corner transitions and edge conditions for consistent panel joins
+  • Rule-based configuration for templates, widths/heights, naming, thresholds
+  • AI-assisted bulk parameter assignment for consistent metadata
+  • Batch processing with transaction grouping and progress feedback
+
+CODE SAMPLE (C#):
+  var walls = WallSelection.GetExterior(doc, selection);
+  var rules = PanelizationRules.Load(config);
+  using (var tx = new TransactionGroup(doc, "Panelize Façade")) {
+    tx.Start();
+    var panels = SegmentationEngine.SplitWalls(walls, rules);
+    AiMetadataEngine.Apply(panels, rules.MetadataSchema);
+    PanelPlacer.ReplaceOrPlaceFamilies(doc, panels, rules.FamilyMap);
+    tx.Assimilate();
+  }
+
+MEDIA:
+  Images: 09-Panel Split-01.png, 09-Panel Split-02.png, 09-Panel Split-03.png (carousel)
+  Video:  ai-wall-panelization.mp4
+
+--------------------------------------------------------------------------------
+PROJECT 10 OF 16
+--------------------------------------------------------------------------------
+
+ID:             revit-panel-joint-controller
+Category:       Computational BIM & DFMA
+Title:          Parametric Wall Panel & Joint Controller System – Fabrication-Aware BIM
+                Automation in Revit
+Short Title:    Wall Panel & Joint Controller
+
+PROBLEM:
+  Modular and prefabricated wall systems must be segmented into production-ready panels,
+  detailed with accurate interlocking joints, and updated quickly across multi-story buildings
+  without geometric instability. Traditional Revit workflows rely on manual reference planes,
+  nested family edits, void cuts, and join corrections — misaligned joints, overlapping geometry,
+  fabrication inconsistencies, poor scalability.
+
+APPROACH:
+  Architected a controller-driven Revit API add-in (C#/.NET) where interactive wall controllers
+  manage panel splits, joint orientation, offsets, and regeneration. Automates half-lap and
+  interlocking joint logic, rule-based segmentation with corner and multi-story continuity,
+  fabrication-aware geometry (thickness, tolerances, CNC-ready detailing), WPF/XAML UI for
+  diagram-based joint control — DFMA-aligned parametric automation.
+
+TECHNOLOGY:
+  Autodesk Revit API (C#/.NET), WPF/XAML UI, parametric geometry manipulation, boolean/void
+  control, event-driven regeneration, family instance manipulation, wall join override logic,
+  controller object modeling
+
+OUTCOME:
+  Reduced wall joint detailing time by 70–85%, eliminated inconsistent half-lap geometry,
+  improved modular modeling speed and iteration flexibility, increased fabrication consistency,
+  reduced geometry errors during design updates.
+
+KEY METRICS:
+  • 70–85% — Joint detailing saved
+  • 5 — System layers
+  • DFMA — Fabrication-aligned
+
+SYSTEM ARCHITECTURE:
+  Wall Element → Controller → Joint Rules → Geometry Engine → Regeneration
+
+DESIGN CONSIDERATIONS:
+  • Controllers drive split positions, joint orientation, offsets without manual reference planes
+  • Automated half-lap and interlocking joints with parametric lap depth
+  • Rule-based segmentation with boundary-aware splits, corner intersections, multi-story continuity
+  • Regeneration accounts for panel thickness, structural layers, intersection depth, tolerances
+  • WPF UI: diagram-based joint direction, spacing, offsets, orientation toggles, panel presets
+  • Ideal for modular construction, timber/LGS framing, offsite manufacturing, industrialized build
+
+CODE SAMPLE (C#):
+  var controller = WallController.Attach(doc, wall, preset);
+  var joints = JointRuleEngine.BuildHalfLap(controller, rules);
+  using (var tx = new Transaction(doc, "Regenerate Panels & Joints")) {
+    tx.Start();
+    GeometryProcessor.ApplySplits(controller, rules.Spacing);
+    JointPlacer.CreateInterlocks(doc, joints, rules.LapDepth);
+    tx.Commit();
+  }
+
+MEDIA:
+  Video: revit-panel-joint-controller.mp4
+  (Screenshots optional — revit-panel-joint-*.jpg per README)
+
+--------------------------------------------------------------------------------
+PROJECT 11 OF 16
+--------------------------------------------------------------------------------
+
+ID:             ifc-damage-export
+Category:       OpenBIM & Infrastructure Inspection
+Title:          IFC4 Damage Export Module – 3D Infrastructure Inspection to OpenBIM
+                Coordination Workflow
+Short Title:    IFC Damage Export Module
+
+PROBLEM:
+  A cloud-based 3D infrastructure inspection product relied on tiled digital-twin models
+  where users place damage markers, draw 3D outlines, and attach classification and inspection
+  metadata. Exports were limited to CSV, DXF, and SHP — with no IFC pathway — so damage findings
+  could not be exchanged with Revit, Solibri, or coordination teams using OpenBIM workflows.
+
+APPROACH:
+  Delivered an export-only IFC4 module (TypeScript) normalizing platform damage records and
+  generating valid STEP files for BIM coordination. Each damage maps to IfcBuildingElementProxy
+  with 3D placement, outline geometry as IfcPolyline footprints, and inspection metadata in
+  Pset_DamageInspection. Input adapters: full JSON API, minimal API contract, existing CSV exports.
+  Validation uses web-ifc parsing plus viewer checks on delivery.
+
+TECHNOLOGY:
+  TypeScript, IFC4 STEP authoring, web-ifc validation, IfcBuildingElementProxy / IfcAnnotation modes,
+  IfcPolyline geometry, IfcPropertySet mapping, JSON and CSV input adapters, CLI export pipeline,
+  local ENU coordinate handling
+
+OUTCOME:
+  Added IFC export alongside existing CSV/DXF/SHP workflows without disrupting the platform,
+  enabled damage handoff to Revit and Solibri, preserved 3D positions and user-drawn outlines,
+  documented extension points for CRS and classification — export-only, no import or external merge.
+
+KEY METRICS:
+  • IFC4 — OpenBIM export
+  • 3 — Input adapters
+  • 100% — Export-only pipeline
+
+SYSTEM ARCHITECTURE:
+  Damage API → Normalize Records → exportDamagesToIfc → IFC4 STEP → BIM Viewers
+
+DESIGN CONSIDERATIONS:
+  • One damage = one IfcBuildingElementProxy — selectable in coordination tools
+  • Outlines as IfcPolyline — matches user-drawn footprints, broad viewer support
+  • Metadata in Pset_DamageInspection — portable across Revit, Solibri, generic viewers
+  • Minimal spatial hierarchy — valid containment without full architect BIM model
+  • Export-only scope — optional IfcAnnotation mode for documentary markup
+  • Adapters: full JSON, minimal JSON, CSV flat export pipeline
+
+CODE SAMPLE (TypeScript):
+  const damages = loadDamagesFromJson(inputPath);
+  const config = loadProjectConfig(projectConfigPath);
+  const result = exportDamagesToIfc(config, damages, {
+    outputPath: "output/damages.ifc",
+    representation: "proxy",
+  });
+  await validateIfcFile(result.outputPath);
+
+MEDIA:
+  Images: Damages visible in IFC.png, Damage_Property.png, Architecture_Diagram.png,
+          IFC Entity Mapping.png (carousel)
+  Video:  (none listed)
+
+--------------------------------------------------------------------------------
+PROJECT 12 OF 16
+--------------------------------------------------------------------------------
+
+ID:             sketchup-fitted-furniture-configurator
+Category:       SketchUp & Parametric Design Automation
+Title:          Parametric Fitted Furniture Configurator — SketchUp Ruby Extension for
+                Bespoke Cabinet & Kitchen Workflows
+Short Title:    SketchUp Fitted Furniture Configurator
+
+PROBLEM:
+  Bespoke furniture design required repeated manual modelling for every size, door style,
+  internal layout, and material variation. This slowed design iteration and made it harder
+  to produce consistent cutting lists and part data for production.
+
+APPROACH:
+  Built a modular SketchUp Ruby extension with HtmlDialog configuration UI, parametric geometry
+  engine generating structured cabinet assemblies from millimetre-based inputs, JSON-driven
+  material and preset libraries, BOM attribute tagging on every generated part, and CSV export
+  for workshop and procurement workflows.
+
+TECHNOLOGY:
+  SketchUp Ruby API, UI::HtmlDialog, HTML/CSS/JavaScript, JSON configuration (materials.json,
+  presets.json), parametric geometry (FFC::CabinetBuilder), material assignment
+  (FFC::MaterialManager), CSV BOM export (FFC::BomExporter), Ruby dialog bridge
+  (FFC::DialogController)
+
+OUTCOME:
+  Delivered a scalable foundation for a bespoke furniture asset library inside SketchUp —
+  suitable for design visualisation, internal configuration workflows, and future expansion
+  into component libraries, supplier catalogues, and advanced manufacturing outputs.
+
+KEY METRICS:
+  • 4+ — Cabinet preset types
+  • CSV — Manufacturing BOM export
+  • 0 — External Ruby gems required
+
+SYSTEM ARCHITECTURE:
+  HtmlDialog UI → Dialog Controller → Cabinet Builder → Material Manager →
+  BOM Metadata → CSV Export
+
+MODULE RESPONSIBILITIES (FFC namespace):
+  • dialog_controller.rb  — HtmlDialog UI bridge and Ruby callbacks
+  • cabinet_builder.rb    — Parametric geometry and part attribution
+  • material_manager.rb   — Material library loading and assignment
+  • bom_exporter.rb       — Structured CSV export from model attributes
+  • data/materials.json   — Production material definitions
+  • data/presets.json     — Standard cabinet type defaults
+  • ui/                   — Configurator interface (HTML, CSS, JavaScript)
+
+KEY FEATURES:
+  • Parametric cabinet generation: wardrobes, media units, base cabinets, wall cabinets
+  • Adjustable dimensions, panel thickness, plinth height, bays, shelves
+  • Door systems: open, slab, shaker, handleless
+  • JSON-driven material library with colour and optional texture support
+  • Internal fittings: drawer stacks, hanging rails, LED strip zones
+  • Hardware options: bar handles and knobs
+  • Structured part naming and BOM metadata on every component
+  • CSV export for manufacturing and cutting-list workflows
+  • Regenerate workflow updates active configured cabinet in model
+
+DESIGN CONSIDERATIONS:
+  • FFC modules expandable without rewriting core logic
+  • Millimetre inputs via SketchUp length helpers; model operations for undo support
+  • Cabinet presets with slab, shaker, handleless door systems
+  • JSON-driven materials and presets for standard type defaults
+  • Regenerate workflow from latest settings
+
+REQUIREMENTS:
+  • SketchUp Pro (Desktop) 2022 or newer
+  • Windows 10/11 or macOS
+  • No external Ruby gems — SketchUp includes everything needed
+
+CODE SAMPLE (Ruby):
+  config = FFC::DialogController.read_config_from_ui
+  model.start_operation("Generate Cabinet", true)
+  assembly = FFC::CabinetBuilder.build(config)
+  FFC::MaterialManager.apply(assembly, config.material_id)
+  FFC::BomExporter.tag_parts(assembly, config)
+  model.commit_operation
+  FFC::BomExporter.export_csv(model, config.output_path)
+
+MEDIA:
+  Images: 12-Fitted-Furniture-01.png (Configuration UI), 12-Fitted-Furniture-02.png (Generated wardrobe)
+  Video:  sketchup-fitted-furniture-configurator.mp4 (optional)
+
+SKILLS & TAGS:
+  SketchUp Ruby API | Parametric Modelling | UI::HtmlDialog | Custom SketchUp Extension
+  Fitted Furniture | Cabinet Design | Kitchen Design | BOM Export | CSV
+  JSON Configuration | Material Libraries | 3D Automation | Ruby
+  CAD Customisation | Design Automation | Manufacturing Workflow
+
+--------------------------------------------------------------------------------
+PROJECT 13 OF 16
+--------------------------------------------------------------------------------
+
+ID:             qa-validation
+Category:       BIM QA & Validation
+Title:          Configurable Model Validation Framework
+Short Title:    BIM Model Validation Framework
+
+PROBLEM:
+  QA reviews relied on manual checklist reviews across 3 linked models, delaying
+  coordination and allowing standard violations to reach client deliverables.
+
+APPROACH:
+  Built an event-driven validation engine with JSON-defined rules, incremental DMU checks,
+  and categorized Excel reports for architects, structure, and MEP teams.
+
+TECHNOLOGY:
+  Revit API, C# .NET, JSON Schema, SQLite, WPF
+
+OUTCOME:
+  Reduced QA review time by 40% and increased error detection before coordination meetings.
+
+KEY METRICS:
+  • 2,000+ — Rules per model
+  • 3 — Linked models integrated
+  • 40% — QA time saved
+
+SYSTEM ARCHITECTURE:
+  Model Events → Rule Engine → Validation → Error Log → Excel Report
+
+DESIGN CONSIDERATIONS:
+  • External event API for thread-safe Revit access
+  • Rule versioning per project BEP and client appendix
+  • Severity tiers (critical / warning / info) for triage
+  • API endpoint for downstream dashboard consumption
+
+MEDIA:
+  Images: qa-validation-ui.jpg, qa-report.jpg
+
+--------------------------------------------------------------------------------
+PROJECT 14 OF 16
+--------------------------------------------------------------------------------
+
+ID:             bim-gis
+Category:       BIM–GIS Integration
+Title:          Revit-to-GIS Spatial Sync Pipeline
+Short Title:    Revit-to-GIS Sync Pipeline
+
+PROBLEM:
+  Site and infrastructure teams needed current building footprints and utility data in ArcGIS,
+  but manual exports were stale within days of model updates.
+
+APPROACH:
+  Automated extraction of georeferenced Revit elements, transformed coordinates via shared CRS
+  definitions, and pushed feature classes to ArcGIS with change detection.
+
+TECHNOLOGY:
+  Revit API, Python, ArcPy, PostGIS, GeoJSON
+
+OUTCOME:
+  Enabled near real-time GIS sync and supported planning decisions on 4 concurrent site packages.
+
+KEY METRICS:
+  • 4 — Site packages synced
+  • <15 min — Sync cycle time
+  • 8,500+ — Features mapped
+
+SYSTEM ARCHITECTURE:
+  Revit Model → Extraction → PostGIS → ArcGIS → Dashboard
+
+DESIGN CONSIDERATIONS:
+  • CRS validation before any coordinate transform
+  • Delta sync using element unique IDs and timestamps
+  • Attribute mapping schema aligned with municipal GIS standards
+  • Fallback manual review queue for unmapped categories
+
+MEDIA:
+  Images: gis-arcgis-sync.jpg, gis-database-schema.jpg
+
+--------------------------------------------------------------------------------
+PROJECT 15 OF 16
+--------------------------------------------------------------------------------
+
+ID:             aps-cloud
+Category:       APS & Cloud Integration
+Title:          ACC Model Data Hub & Forge Viewer Integration
+Short Title:    ACC Model Data Hub
+
+PROBLEM:
+  Stakeholders outside Revit could not access live model metrics, forcing repetitive exports
+  and email-based status updates.
+
+APPROACH:
+  Integrated Autodesk Platform Services (Forge) with ACC/BIM 360 to extract model properties,
+  store in a cloud database, and surface read-only dashboards via a custom web viewer.
+
+TECHNOLOGY:
+  APS / Forge API, ACC BIM 360, Node.js, PostgreSQL, React
+
+OUTCOME:
+  Gave PM and client teams self-serve model insights without Revit licenses, cutting
+  status-report prep by 50%.
+
+KEY METRICS:
+  • 6 — Active ACC projects
+  • 50% — Report prep saved
+  • 99.2% — Extraction accuracy
+
+SYSTEM ARCHITECTURE:
+  Revit Model → APS / Forge → Database → Web App → Dashboard
+
+DESIGN CONSIDERATIONS:
+  • OAuth token refresh and scoped ACC permissions
+  • Incremental model derivative processing
+  • Property set filtering to reduce payload size
+  • Role-based dashboard views for client vs internal teams
+
+MEDIA:
+  Images: aps-dashboard.jpg
+
+--------------------------------------------------------------------------------
+PROJECT 16 OF 16
+--------------------------------------------------------------------------------
+
+ID:             model-coordination
+Category:       Systems Design
+Title:          Multi-Discipline Model Coordination Framework
+Short Title:    Multi-Discipline Coordination
+
+PROBLEM:
+  Architectural and structural models diverged on levels, grids, and shared coordinates,
+  causing alignment issues in federated views.
+
+APPROACH:
+  Established a coordination framework with BEP-aligned worksets, shared positioning protocols,
+  and automated pre-coordination checks before weekly BIM meetings.
+
+TECHNOLOGY:
+  Revit, BEP workflows, Dynamo, Navisworks clash presets
+
+OUTCOME:
+  Improved federated model alignment and cut coordination meeting time by 30% across
+  multi-discipline teams.
+
+KEY METRICS:
+  • 3 — Disciplines coordinated
+  • 30% — Meeting time saved
+  • LOD 300 — Delivery standard
+
+SYSTEM ARCHITECTURE:
+  BEP Setup → Pre-Checks → Federated Model → Clash Review → Sign-off
+
+DESIGN CONSIDERATIONS:
+  • Shared coordinates locked after design development milestone
+  • Workset strategy mapped to delivery phases and teams
+  • Grid and level naming enforced via pre-flight scripts
+  • Clash matrix prioritized by zone and discipline responsibility
+
+MEDIA:
+  (No images listed in portfolio data)
+
+================================================================================
+5. TECHNOLOGY STACK OVERVIEW
+================================================================================
+
+BIM / CAD PLATFORMS:
+  Autodesk Revit, AutoCAD, SketchUp Pro, Navisworks, Dynamo
+
+REVIT / AUTOCAD DEVELOPMENT:
+  Revit API (C# / .NET), AutoCAD .NET API (C#), WPF / XAML UI, FilteredElementCollector,
+  IndependentTag API, solid intersection geometry, FamilyInstance placement, transactions
+
+SKETCHUP:
+  SketchUp Ruby API, UI::HtmlDialog, HTML/CSS/JavaScript
+
+OPENBIM / DATA:
+  IFC4 STEP authoring, TypeScript, web-ifc, IfcBuildingElementProxy, IfcPolyline,
+  IfcPropertySet, JSON Schema, GeoJSON
+
+CLOUD & INTEGRATION:
+  Autodesk Platform Services (APS / Forge), ACC / BIM 360, Node.js, PostgreSQL, React,
+  cloud database synchronization, OAuth
+
+GIS:
+  ArcGIS, ArcPy, PostGIS, shared coordinates, CRS validation, BIM–GIS sync
+
+AI / AUTOMATION:
+  Cloud AI/LLM integration for Revit command interpretation, AI-assisted PDF review,
+  AI-assisted metadata assignment, natural-language modeling interfaces
+
+SCRIPTING & LANGUAGES:
+  C#, Ruby, TypeScript, Python, AutoLISP
+
+OUTPUT FORMATS:
+  DWG, DXF, CSV, Excel, IFC4 STEP, PDF, GeoJSON, SHP
+
+================================================================================
+6. MEDIA ASSETS REFERENCE
+================================================================================
+
+PROJECT IMAGES (public/images/projects/)
+----------------------------------------
+  01-Engineering Automation-01.png, 01-Engineering Automation-02.png
+  02-CAD Viewer-01.png, 02-CAD Viewer-02.png, 02-CAD Viewer-03.png
+  03-3D CAD Automation-01.png … 03-3D CAD Automation-08.png
+  revit-tagging-01.jpg … revit-tagging-07.jpg
+  revit-clash-01.jpg … revit-clash-09.jpg
+  revit-penetration-01.jpg … revit-penetration-09.jpg
+  07-Revit-MCP-1.png, 07-Revit-MCP-2.png, 07-Revit-MCP-3.png
+  08-GeoJson-1.png, 08-GeoJson-2.png
+  09-Panel Split-01.png, 09-Panel Split-02.png, 09-Panel Split-03.png
+  Damages visible in IFC.png, Damage_Property.png, Architecture_Diagram.png, IFC Entity Mapping.png
+  12-Fitted-Furniture-01.png, 12-Fitted-Furniture-02.png
+  qa-validation-ui.jpg, qa-report.jpg
+  gis-arcgis-sync.jpg, gis-database-schema.jpg
+  aps-dashboard.jpg
+
+PROJECT VIDEOS (public/videos/)
+-------------------------------
+  autocad-engineering-automation.mp4
+  cad-measurement-platform.mp4
+  parametric-modular-platform.mp4
+  revit-tagging-automation.mp4
+  revit-clash-coordination.mp4
+  revit-mep-penetration.mp4
+  ai-revit-automation-platform.mp4
+  geospatial-bim-integration.mp4
+  ai-wall-panelization.mp4
+  revit-panel-joint-controller.mp4
+  sketchup-fitted-furniture-configurator.mp4 (optional)
+
+================================================================================
+7. SKILLS & KEYWORDS INDEX
+================================================================================
+
+Revit API | AutoCAD .NET | SketchUp Ruby API | C# | TypeScript | Python | Ruby
+WPF | HtmlDialog | Dynamo | Navisworks | IFC4 | OpenBIM | APS | Forge | ACC | BIM 360
+Parametric Modelling | BIM Automation | CAD Automation | Clash Detection | MEP Coordination
+Tagging Automation | Penetration / Opening Generation | Wall Panelization | DFMA
+BIM QA | Model Validation | BIM–GIS | ArcGIS | PostGIS | GeoJSON
+AI-Assisted BIM | Natural Language Modeling | Cloud Integration | BOM Export | CSV
+Fitted Furniture | Cabinet Design | Kitchen Design | Material Libraries
+Infrastructure Inspection | Damage Export | Digital Twin | Fabrication Workflow
+Multi-Discipline Coordination | BEP | Shared Coordinates | LOD 300
+
+================================================================================
+END OF DOCUMENT
+================================================================================
+
+Portfolio content © Md Jakir Ali
+Generated from portfolio website source data — May 2026

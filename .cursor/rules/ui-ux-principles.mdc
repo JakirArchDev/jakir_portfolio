@@ -1,0 +1,31 @@
+---
+description: UI/UX design principles for the Autodesk-style portfolio
+globs: src/**/*.{tsx,ts,css}
+alwaysApply: false
+---
+
+# Portfolio UI/UX Principles
+
+Full reference: `docs/design-principles.md`.
+
+## Identity
+- Keep Autodesk ACC-inspired chrome (dark ribbon, canvas, panels, 2px radius, `#0696d7`).
+- No purple gradients, glass glow, Inter/Roboto defaults, or generic SaaS marketing looks.
+
+## Structure
+- One job per section. Hero = identity + one proof + one CTA.
+- Hierarchy via type/weight/muted color/spacing — not extra badges or borders.
+- Use spacing tokens (`--space-1`…`--space-7`, 4px grid). Same `max-w-7xl` + side padding.
+
+## Interaction
+- Focus-visible ring on all controls; min hit target 32px.
+- One primary button per group; secondary for alternatives.
+- Motion 150–250ms; honor `prefers-reduced-motion`.
+
+## Accessibility
+- Skip link, landmarks, meaningful alt text, AA contrast.
+- Explicit empty/error/loading for lists and search.
+
+## Density
+- Dense OK for tool UI (search, code). Narrative sections need whitespace.
+- Prefer fewer nested panels. Cards for browse/select only.

@@ -1,0 +1,17 @@
+{
+  "name": "Md Jakir Ali — Portfolio",
+  "short_name": "Md Jakir Ali",
+  "description": "Senior CAD & Engineering Automation Developer: Python drawing and geometry engines, CAD/GIS automation, engineering validation and AI-assisted tools.",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "theme_color": "#1e3a5f",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "lang": "en"
+}
